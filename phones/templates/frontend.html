@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Price Comparison</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .result-card {
+            transition: all 0.3s ease;
+        }
+        .result-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .price-difference {
+            font-weight: 600;
+        }
+        .cheaper {
+            color: #10b981;
+        }
+        .expensive {
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-800">
+    <div id="vanta-bg" class="fixed inset-0 -z-10"></div>
+    
+    <div class="container mx-auto px-4 py-12">
+        <!-- Header -->
+        <header class="text-center mb-16" data-aos="fade-down">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Phone Price Comparison</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Compare phone prices across different stores</p>
+        </header>
+
+        <!-- Query Input Section -->
+        <section class="bg-white rounded-xl shadow-lg p-6 mb-12 max-w-4xl mx-auto" data-aos="fade-up">
+            <div class="flex items-center mb-4">
+                <i data-feather="search" class="text-blue-500 mr-2"></i>
+                <h2 class="text-2xl font-semibold text-gray-800">Enter Your Question</h2>
+            </div>
+            
+            <form id="queryForm" class="space-y-4">
+                <div>
+                    <label for="query" class="block text-sm font-medium text-gray-700 mb-1">Question</label>
+                    <textarea id="query" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Which phones are cheaper at Anhoch than Neptun?"></textarea>
+                </div>
+                
+                <button type="submit" class="w-full md:w-auto bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg transition duration-200 flex items-center justify-center">
+                    <i data-feather="play" class="mr-2"></i>
+                    Execute Query
+                </button>
+            </form>
+        </section>
+
+        <!-- Message Box for Alerts -->
+        <div id="messageBox" class="hidden fixed inset-0 flex items-center justify-center z-50">
+            <div class="bg-white rounded-lg shadow-xl p-6 max-w-sm mx-auto">
+                <h3 class="text-lg font-semibold mb-2">Notice</h3>
+                <p id="messageText" class="text-gray-700 mb-4"></p>
+                <div class="flex justify-end">
+                    <button id="closeMessage" class="bg-blue-500 text-white px-4 py-2 rounded-lg">OK</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <section id="resultsSection" class="hidden" data-aos="fade-up">
+            <div class="flex items-center mb-6">
+                <i data-feather="list" class="text-green-500 mr-2"></i>
+                <h2 class="text-2xl font-semibold text-gray-800">Query Results</h2>
+            </div>
+            <div id="sparqlQueryBox" class="bg-gray-100 rounded-lg p-4 mb-4 text-sm font-mono text-gray-700 hidden"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="resultsContainer">
+                <!-- Results will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <!-- Query Visualization Section -->
+        <section id="visualizationSection" class="hidden mt-12 bg-white rounded-xl shadow-lg p-6" data-aos="fade-up">
+            <div class="flex items-center mb-4">
+                <i data-feather="bar-chart-2" class="text-purple-500 mr-2"></i>
+                <h2 class="text-2xl font-semibold text-gray-800">Price Comparison</h2>
+            </div>
+            
+            <div class="h-64" id="chartContainer">
+                <!-- Chart will be rendered here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    // Initialize animations and icons
+    AOS.init();
+    feather.replace();
+
+    // Set up Vanta.js background
+    VANTA.GLOBE({
+        el: "#vanta-bg",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200.00,
+        minWidth: 200.00,
+        scale: 1.00,
+        scaleMobile: 1.00,
+        color: "#3b82f6",
+        backgroundColor: "#f8fafc",
+        size: 0.8
+    });
+
+    // Custom message box for alerts
+    function showMessage(text) {
+        document.getElementById('messageText').innerText = text;
+        document.getElementById('messageBox').classList.remove('hidden');
+    }
+
+    document.getElementById('closeMessage').addEventListener('click', () => {
+        document.getElementById('messageBox').classList.add('hidden');
+    });
+
+    document.getElementById('queryForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const queryText = document.getElementById('query').value.trim();
+
+        if (!queryText) {
+            showMessage('Please enter a query.');
+            return;
+        }
+
+        const submitBtn = e.target.querySelector('button[type="submit"]');
+        const originalBtnText = submitBtn.innerHTML;
+        submitBtn.innerHTML = '<i data-feather="loader" class="animate-spin mr-2"></i> Processing...';
+        feather.replace();
+
+        try {
+            const response = await fetch('/api', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ query: queryText })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                showMessage(`An error occurred: ${data.error}`);
+                console.error('API Error:', data.error);
+                return;
+            }
+
+            let results = data.results ?? data;
+            let sparqlQuery = data.sparql_query ?? null;
+            let visualization = data.visualization ?? "table";
+
+            displaySparqlQuery(sparqlQuery);
+            displayResults(results, visualization);
+            displayChart(results, visualization);
+            console.log("API returned:", data);
+
+        } catch (error) {
+            console.error('Error executing query:', error);
+            showMessage('An unexpected error occurred. Check the console for details.');
+        } finally {
+            submitBtn.innerHTML = originalBtnText;
+            feather.replace();
+        }
+    });
+
+    function displaySparqlQuery(query) {
+        const box = document.getElementById('sparqlQueryBox');
+        if (query) {
+            box.textContent = query;
+            box.classList.remove('hidden');
+        } else {
+            box.classList.add('hidden');
+        }
+    }
+
+    function displayResults(results, visualization) {
+        const resultsContainer = document.getElementById('resultsContainer');
+        const resultsSection = document.getElementById('resultsSection');
+        resultsContainer.innerHTML = '';
+        resultsSection.classList.remove('hidden');
+
+        if (visualization === "count") {
+            // Show a big number
+            let count = 0;
+            if (results && results.length > 0) {
+                // Try to find a count variable
+                const keys = Object.keys(results[0]);
+                const countKey = keys.find(k => k.toLowerCase().includes('count'));
+                count = countKey ? results[0][countKey] : results.length;
+            }
+            resultsContainer.innerHTML = `
+                <div class="bg-white rounded-xl shadow-lg p-8 flex flex-col items-center justify-center col-span-full">
+                    <span class="text-6xl font-bold text-blue-600">${count}</span>
+                    <span class="text-lg text-gray-700 mt-2">Phones Sold</span>
+                </div>
+            `;
+            return;
+        }
+
+        if (!results || results.length === 0) {
+            resultsContainer.innerHTML = '<p class="text-gray-500 text-center col-span-full">No results found.</p>';
+            return;
+        }
+
+        results.forEach(item => {
+            // Always show both Anhoch and Neptun price, or "NOT FOUND"
+            const card = document.createElement('div');
+            card.className = 'result-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-200 cursor-pointer';
+
+            // Prepare phone details for URL (encode as query params)
+            const params = new URLSearchParams({
+                phoneLabel: item.phoneLabel ?? '',
+                ram: item.ram ?? '',
+                rom: item.rom ?? '',
+                anhochPrice: item.anhochPrice ?? '',
+                anhochURL: item.anhochURL ?? '',
+                neptunPrice: item.neptunPrice ?? '',
+                neptunURL: item.neptunURL ?? ''
+            }).toString();
+
+            card.onclick = () => {
+                window.location.href = `/phone-details.html?${params}`;
+            };
+
+            // Format prices or show NOT FOUND
+            let anhochPriceDisplay = "NOT FOUND";
+            let neptunPriceDisplay = "NOT FOUND";
+            if (item.anhochPrice && item.anhochPrice !== "NOT FOUND") {
+                const anhochPrice = parseFloat(item.anhochPrice);
+                anhochPriceDisplay = !isNaN(anhochPrice) ? 'MKD' + anhochPrice.toFixed(2) : "NOT FOUND";
+            }
+            if (item.neptunPrice && item.neptunPrice !== "NOT FOUND") {
+                const neptunPrice = parseFloat(item.neptunPrice);
+                neptunPriceDisplay = !isNaN(neptunPrice) ? 'MKD' + neptunPrice.toFixed(2) : "NOT FOUND";
+            }
+
+            card.innerHTML = `
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">${item.phoneLabel ?? ''}</h3>
+                    <div class="mb-2 flex justify-between">
+                        <span class="text-gray-600">Anhoch Price:</span>
+                        <span class="font-medium">${anhochPriceDisplay}</span>
+                    </div>
+                    <div class="mb-2 flex justify-between">
+                        <span class="text-gray-600">Neptun Price:</span>
+                        <span class="font-medium">${neptunPriceDisplay}</span>
+                    </div>
+                    <div class="mt-4 flex justify-between text-sm text-gray-500">
+                        <span>RAM: ${item.ram ?? 'NOT FOUND'}</span>
+                        <span>ROM: ${item.rom ?? 'NOT FOUND'}</span>
+                    </div>
+                </div>
+            `;
+            resultsContainer.appendChild(card);
+        });
+    }
+
+    function displayChart(results, visualization) {
+        const chartContainer = document.getElementById('visualizationSection');
+        if (visualization === "count") {
+            chartContainer.classList.add('hidden');
+            return;
+        }
+
+        const hasComparisonData = results.length > 0 && results[0].anhochPrice !== undefined && results[0].neptunPrice !== undefined;
+        if (!hasComparisonData) {
+            chartContainer.classList.add('hidden');
+            return;
+        }
+
+        const chartDiv = document.getElementById('chartContainer');
+        chartDiv.innerHTML = '';
+        const ctx = document.createElement('canvas');
+        chartDiv.appendChild(ctx);
+
+        const labels = results.map(item => item.phoneLabel);
+        const anhochData = results.map(item => parseFloat(item.anhochPrice));
+        const neptunData = results.map(item => parseFloat(item.neptunPrice));
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [
+                    { label: 'Anhoch Prices', data: anhochData, backgroundColor: 'rgba(59, 130, 246, 0.7)', borderColor: 'rgba(59, 130, 246, 1)', borderWidth: 1 },
+                    { label: 'Neptun Prices', data: neptunData, backgroundColor: 'rgba(239, 68, 68, 0.7)', borderColor: 'rgba(239, 68, 68, 1)', borderWidth: 1 }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { beginAtZero: false, title: { display: true, text: 'Price (MKD)' } },
+                    x: { title: { display: true, text: 'Phone Models' } }
+                },
+                plugins: {
+                    tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': MKD' + ctx.raw } },
+                    legend: { position: 'top' }
+                }
+            }
+        });
+        chartContainer.classList.remove('hidden');
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+scrapers/
+.env
+.ipynb_checkpoints
+phone_api_project/settings.py

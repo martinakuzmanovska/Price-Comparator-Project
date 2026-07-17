@@ -1,0 +1,3041 @@
+@prefix ex: <http://localhost:8990/phones#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Phone a rdfs:Class .
+
+ex:Sale a rdfs:Class .
+
+ex:Store a rdfs:Class .
+
+ex:IPHONE_14_Midnight_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 14 Midnight 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_14_Midnight_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_14_Starlight_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 14 Starlight 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_14_Starlight_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_15_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 15 Black 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_15_Black_6GB_128GB_Anhoch,
+        ex:IPHONE_15_Black_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_15_Blue_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 15 Blue 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_15_Blue_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_15_Green_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 15 Green 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_15_Green_6GB_128GB_Anhoch,
+        ex:IPHONE_15_Green_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_15_PLUS_Green_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 15 PLUS Green 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_15_PLUS_Green_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_15_Pink_6GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 15 Pink 6GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_15_Pink_6GB_128GB_Anhoch,
+        ex:IPHONE_15_Pink_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:IPHONE_16_White_8GB_128GB a ex:Phone ;
+    rdfs:label "IPHONE 16 White 8GB/128GB" ;
+    ex:isSoldAt ex:IPHONE_16_White_8GB_128GB_Anhoch,
+        ex:IPHONE_16_White_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A06_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A06 Black 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A06_Black_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A06_Black_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A06_Gold_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A06 Gold 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A06_Gold_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A06_Gold_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A06_Light_Blue_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A06 Light Blue 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A06_Light_Blue_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A06_Light_Blue_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A16_Black_4GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A16 Black 4GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A16_Black_4GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A16_Black_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A16_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A16 Black 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A16_Black_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A16_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A16_Grey_4GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A16 Grey 4GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A16_Grey_4GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A16_Grey_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A16_Grey_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A16 Grey 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A16_Grey_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A16_Grey_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A16_Light_Green_4GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A16 Light Green 4GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A16_Light_Green_4GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A16_Light_Green_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A16_Light_Green_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A16 Light Green 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A16_Light_Green_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A16_Light_Green_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A25_A256F_5G_Dual_Sim_Blue_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A25 A256F 5G Dual Sim Blue 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A25_A256F_5G_Dual_Sim_Blue_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A25_A256F_5G_Dual_Sim_Yellow_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A25 A256F 5G Dual Sim Yellow 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A25_A256F_5G_Dual_Sim_Yellow_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A26_5G_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A26 5G Black 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A26_5G_Black_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A26_5G_Black_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A26_5G_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A26 5G Black 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A26_5G_Black_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A26_5G_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A26_5G_Mint_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A26 5G Mint 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A26_5G_Mint_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A26_5G_Mint_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A26_5G_Mint_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A26 5G Mint 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A26_5G_Mint_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A26_5G_Mint_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A26_5G_White_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A26 5G White 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A26_5G_White_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A26_5G_White_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A26_5G__SM_A266BZWBEUC__White_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A26 5G (SM-A266BZWBEUC) White 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A26_5G__SM_A266BZWBEUC__White_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome Black 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome Black 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome Lavander 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome Lavander 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome Lime 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome Lime 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome White 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_6GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A36 5G Awesome White 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A55_5G_Awesome_Lemon_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A55 5G Awesome Lemon 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A55_5G_Awesome_Lemon_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A55_5G_Awesome_Lilac_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A55 5G Awesome Lilac 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A55_5G_Awesome_Lilac_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A55_5G_Awesome_Navy_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A55 5G Awesome Navy 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A55_5G_Awesome_Navy_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Graphite 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Graphite 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Lightgray 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Lightgray 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Olive 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Olive 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Pink 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY A56 5G Awesome Pink 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_FLIP6_5G_Silver_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY FLIP6 5G Silver 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_FLIP6_5G_Silver_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_FLIP6_5G_Silver_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_FOLD6_5G_Silver_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY FOLD6 5G Silver 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_FOLD6_5G_Silver_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S23FE_5G__6_4___50MP_8MP_12MP_10MP__4500_mAh_Graphite_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S23FE 5G, 6.4\", 50MP+8MP+12MP/10MP, 4500 mAh Graphite 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S23FE_5G__6_4___50MP_8MP_12MP_10MP__4500_mAh_Graphite_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24FE 5G Blue 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24FE_5G_Blue_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24FE_5G_Blue_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24FE 5G Graphite 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24FE 5G Graphite 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Mint_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24FE 5G Mint 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24FE_5G_Mint_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24FE_5G_Mint_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24 5G Black 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24 5G Black 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S24_5G_Cobalt_Violet_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24 5G Cobalt Violet 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24_5G_Cobalt_Violet_8GB_128GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24 5G Gray 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24 5G Gray 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S24__5G_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S24+ 5G Black 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S24__5G_Black_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Blueblack_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Blueblack 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Blueblack_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Icyblue 12GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_128GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Icyblue 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Mint 12GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_128GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Mint 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Navy 12GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_128GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Navy 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Silver Shadow 12GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_128GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_128GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G Silver Shadow 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G__SM_S931BZKDEUC__Blue_Black_12GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G (SM-S931BZKDEUC) Blue Black 12GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G__SM_S931BZKDEUC__Blue_Black_12GB_128GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_S25_5G__SM_S931BZKGEUC__Blue_Black_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 5G (SM-S931BZKGEUC) Blue Black 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_5G__SM_S931BZKGEUC__Blue_Black_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Black 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Black 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_512GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Gray 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Gray 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_512GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silver_Blue_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Silver Blue 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silver_Blue_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silver_Blue_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Silver Blue 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silver_Blue_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silverblue_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Silverblue 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silverblue_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silverblue_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Silverblue 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silverblue_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_White_Silver_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium White Silver 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_White_Silver_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_White_Silver_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium White Silver 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_White_Silver_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Whitesilver_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G Titanium Whitesilver 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Whitesilver_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G__SM_S938BZSGEUC__Titanium_Whitesilver_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25 ULTRA 5G (SM-S938BZSGEUC) Titanium Whitesilver 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25_ULTRA_5G__SM_S938BZSGEUC__Titanium_Whitesilver_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Icyblue 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Icyblue 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_512GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Mint 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Mint 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Navy 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_256GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Navy 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_512GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Silver Shadow 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G Silver Shadow 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_512GB_Anhoch,
+        ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_S25__5G__SM_S936BLGGEUC__Mint_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY S25+ 5G (SM-S936BLGGEUC) Mint 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_S25__5G__SM_S936BLGGEUC__Mint_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_XCOVER7_RUGGED_5G_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY XCOVER7 RUGGED 5G Black 6GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_XCOVER7_RUGGED_5G_Black_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BDBGEUC__NAVY_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 5G (SM-F766BDBGEUC) NAVY 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BDBGEUC__NAVY_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BDBHEUC__NAVY_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 5G (SM-F766BDBHEUC) NAVY 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BDBHEUC__NAVY_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZKGEUC__JETBLACK_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 5G (SM-F766BZKGEUC) JETBLACK 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZKGEUC__JETBLACK_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZKHEUC__JETBLACK_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 5G (SM-F766BZKHEUC) JETBLACK 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZKHEUC__JETBLACK_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZRGEUC__CORALRED_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 5G (SM-F766BZRGEUC) CORALRED 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZRGEUC__CORALRED_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZKGEUC__BLACK_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 FE 5G (SM-F761BZKGEUC) BLACK 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZKGEUC__BLACK_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZKHEUC__BLACK_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 FE 5G (SM-F761BZKHEUC) BLACK 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZKHEUC__BLACK_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZWGEUC__WHITE_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 FE 5G (SM-F761BZWGEUC) WHITE 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZWGEUC__WHITE_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZWHEUC__WHITE_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP7 FE 5G (SM-F761BZWHEUC) WHITE 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZWHEUC__WHITE_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Blue_Shadow_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 5G Blue Shadow 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Blue_Shadow_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Blue_Shadow_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 5G Blue Shadow 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Blue_Shadow_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Coral_Red_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 5G Coral Red 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Coral_Red_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Coral_Red_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 5G Coral Red 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Coral_Red_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Jet_Black_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 5G Jet Black 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Jet_Black_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Jet_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 5G Jet Black 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Jet_Black_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_Black_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 FE 5G Black 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_Black_8GB_128GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 FE 5G Black 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_Black_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_White_8GB_128GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 FE 5G White 8GB/128GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_White_8GB_128GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_White_8GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FLIP 7 FE 5G White 8GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_White_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BDBBEUC__NAVY_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD7 5G (SM-F966BDBBEUC) NAVY 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BDBBEUC__NAVY_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BDBCEUC__NAVY_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD7 5G (SM-F966BDBCEUC) NAVY 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BDBCEUC__NAVY_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZKBEUC__JETBLACK_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD7 5G (SM-F966BZKBEUC) JETBLACK 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZKBEUC__JETBLACK_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZKCEUC__JETBLACK_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD7 5G (SM-F966BZKCEUC) JETBLACK 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZKCEUC__JETBLACK_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZSBEUC__SILVER_SHADOW_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD7 5G (SM-F966BZSBEUC) SILVER SHADOW 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZSBEUC__SILVER_SHADOW_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_6_5G_Navy_Blue_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD 6 5G Navy Blue 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD_6_5G_Navy_Blue_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Blue_Shadow_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD 7 5G Blue Shadow 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Blue_Shadow_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Jet_Black_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD 7 5G Jet Black 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Jet_Black_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Jet_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD 7 5G Jet Black 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Jet_Black_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Silver_Shadow_12GB_256GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD 7 5G Silver Shadow 12GB/256GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Silver_Shadow_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Silver_Shadow_12GB_512GB a ex:Phone ;
+    rdfs:label "SAMSUNG GALAXY Z FOLD 7 5G Silver Shadow 12GB/512GB" ;
+    ex:isSoldAt ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Silver_Shadow_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_14T_5G_Titan_Blue_12GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T 5G Titan Blue 12GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_5G_Titan_Blue_12GB_256GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_14T_Lemon_Green_12GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T Lemon Green 12GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_Lemon_Green_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_14T_PRO_5G_Titan_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T PRO 5G Titan Black 12GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_PRO_5G_Titan_Black_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_14T_PRO_5G_Titan_Blue_12GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T PRO 5G Titan Blue 12GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_PRO_5G_Titan_Blue_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_14T_PRO_Titan_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T PRO Titan Black 12GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_PRO_Titan_Black_12GB_512GB_Anhoch,
+        ex:XIAOMI_14T_PRO_Titan_Black_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_14T_Titan_Black_12GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T Titan Black 12GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_Titan_Black_12GB_256GB_Anhoch,
+        ex:XIAOMI_14T_Titan_Black_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_14T_Titan_Blue_12GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI 14T Titan Blue 12GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_14T_Titan_Blue_12GB_256GB_Anhoch,
+        ex:XIAOMI_14T_Titan_Blue_12GB_256GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_14_ULTRA_5G_Black_16GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI 14 ULTRA 5G Black 16GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_14_ULTRA_5G_Black_16GB_512GB_Anhoch ;
+    ex:ram "16GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 6.79\", 108+2/13MP, 5030mAh, Midnight Black 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_6GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 6.79\", 108+2/13MP, 5030mAh, Midnight Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Ocean_Blue_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 6.79\", 108+2/13MP, 5030mAh, Ocean Blue 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Ocean_Blue_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Ocean_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 6.79\", 108+2/13MP, 5030mAh, Ocean Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Ocean_Blue_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Pearl_Pink_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 6.79\", 108+2/13MP, 5030mAh, Pearl Pink 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Pearl_Pink_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_13_Ocean_Blue_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 Ocean Blue 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_Ocean_Blue_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_13_Pearl_Pink_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 Pearl Pink 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_Pearl_Pink_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_13_Pearl_Pink_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 13 Pearl Pink 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_13_Pearl_Pink_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_14C_Midnight_Black_4GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 14C Midnight Black 4GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_14C_Midnight_Black_4GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_14C_Midnight_Black_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_14C_Midnight_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 14C Midnight Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_14C_Midnight_Black_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_14C_Midnight_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_14C_Sage_Green_4GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 14C Sage Green 4GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_14C_Sage_Green_4GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_14C_Sage_Green_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_14C_Sage_Green_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 14C Sage Green 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_14C_Sage_Green_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_14C_Sage_Green_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_14C_Starry_Blue_4GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 14C Starry Blue 4GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_14C_Starry_Blue_4GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_14C_Starry_Blue_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_14C_Starry_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 14C Starry Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_14C_Starry_Blue_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_14C_Starry_Blue_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_15C_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15C Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15C_Black_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_15C_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15C Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15C_Blue_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_15C_Midnight_Black_4GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15C Midnight Black 4GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15C_Midnight_Black_4GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_15C_Midnight_Black_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_15C_Midnight_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15C Midnight Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15C_Midnight_Black_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_15C_Midnight_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_15C_Moonlight_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15C Moonlight Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15C_Moonlight_Blue_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_15C_Moonlight_Blue_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_15_Midnight_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15 Midnight Black 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15_Midnight_Black_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_15_Sandy_Purple_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15 Sandy Purple 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15_Sandy_Purple_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_15_Titan_Gray_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI 15 Titan Gray 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_15_Titan_Gray_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_A5_Midnight_Black_3GB_64GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI A5 Midnight Black 3GB/64GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_A5_Midnight_Black_3GB_64GB_Anhoch,
+        ex:XIAOMI_REDMI_A5_Midnight_Black_3GB_64GB_Neptun ;
+    ex:ram "3GB" ;
+    ex:rom "64GB" .
+
+ex:XIAOMI_REDMI_A5_Midnight_Black_4GB___128GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI A5 Midnight Black 4GB  /128GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_A5_Midnight_Black_4GB___128GB___Neptun ;
+    ex:ram "4GB  " ;
+    ex:rom "128GB  " .
+
+ex:XIAOMI_REDMI_A5_Ocean_Blue_3GB_64GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI A5 Ocean Blue 3GB/64GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_A5_Ocean_Blue_3GB_64GB_Anhoch,
+        ex:XIAOMI_REDMI_A5_Ocean_Blue_3GB_64GB_Neptun ;
+    ex:ram "3GB" ;
+    ex:rom "64GB" .
+
+ex:XIAOMI_REDMI_A5_Ocean_Blue_4GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI A5 Ocean Blue 4GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_A5_Ocean_Blue_4GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_A5_Ocean_Blue_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_A5_Sandy_Gold_3GB_64GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI A5 Sandy Gold 3GB/64GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_A5_Sandy_Gold_3GB_64GB_Anhoch,
+        ex:XIAOMI_REDMI_A5_Sandy_Gold_3GB_64GB_Neptun ;
+    ex:ram "3GB" ;
+    ex:rom "64GB" .
+
+ex:XIAOMI_REDMI_A5_Sandy_Gold_4GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI A5 Sandy Gold 4GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_A5_Sandy_Gold_4GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_A5_Sandy_Gold_4GB_128GB_Neptun ;
+    ex:ram "4GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_NOTE_13_Mint_Green_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 13 Mint Green 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_13_Mint_Green_6GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_13_Mint_Green_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_NOTE_14S_Aurora_Purple_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14S Aurora Purple 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14S_Aurora_Purple_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14S_Aurora_Purple_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14S_Midnight_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14S Midnight Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14S_Midnight_Black_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14S_Midnight_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14S_Ocean_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14S Ocean Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14S_Ocean_Blue_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14S_Ocean_Blue_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Midnight_Black_6GB___128GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 4G Midnight Black 6GB  /128GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_4G_Midnight_Black_6GB___128GB___Neptun ;
+    ex:ram "6GB  " ;
+    ex:rom "128GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Midnight_Black_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 4G Midnight Black 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_4G_Midnight_Black_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Mist_Purple_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 4G Mist Purple 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_4G_Mist_Purple_6GB_128GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14_4G_Mist_Purple_6GB_128GB_Neptun ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Ocean_Blue_6GB___128GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 4G Ocean Blue 6GB  /128GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_4G_Ocean_Blue_6GB___128GB___Neptun ;
+    ex:ram "6GB  " ;
+    ex:rom "128GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Ocean_Blue_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 4G Ocean Blue 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_4G_Ocean_Blue_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Purple_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 4G Purple 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_4G_Purple_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14_4G_Purple_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_Midnight_Black_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 Midnight Black 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_Midnight_Black_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_Midnight_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 Midnight Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_Midnight_Black_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_Ocean_Blue_6GB_128GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 Ocean Blue 6GB/128GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_Ocean_Blue_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_Ocean_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 Ocean Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_Ocean_Blue_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Aurora_Purple_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO 4G Aurora Purple 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Aurora_Purple_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Midnight_Black_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO 4G Midnight Black 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Midnight_Black_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Ocean_Blue_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO 4G Ocean Blue 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Ocean_Blue_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_Aurora_Purple_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO Aurora Purple 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO_Aurora_Purple_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_Ocean_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO Ocean Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO_Ocean_Blue_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_12GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Frost Blue 12GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_12GB___512GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Frost Blue 12GB  /512GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_12GB___512GB___Neptun ;
+    ex:ram "12GB  " ;
+    ex:rom "512GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Frost Blue 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Frost Blue 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavander_Purple_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Lavander Purple 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavander_Purple_8GB_256GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavander_Purple_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavender_Purple_12GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Lavender Purple 12GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavender_Purple_12GB_512GB_Anhoch ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavender_Purple_12GB___512GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Lavender Purple 12GB  /512GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavender_Purple_12GB___512GB___Neptun ;
+    ex:ram "12GB  " ;
+    ex:rom "512GB  " .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_12GB_512GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Midnight Black 12GB/512GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_12GB_512GB_Anhoch,
+        ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_12GB_512GB_Neptun ;
+    ex:ram "12GB" ;
+    ex:rom "512GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_8GB_256GB a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Midnight Black 8GB/256GB" ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_8GB___256GB__ a ex:Phone ;
+    rdfs:label "XIAOMI REDMI NOTE 14 PRO+ 5G Midnight Black 8GB  /256GB  " ;
+    ex:isSoldAt ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_8GB___256GB___Neptun ;
+    ex:ram "8GB  " ;
+    ex:rom "256GB  " .
+
+ex:_IPHONE_15_Blue_MTP43RXA_6GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 15 Blue MTP43RXA 6GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_15_Blue_MTP43RXA_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_15_Yellow_6GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 15 Yellow 6GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_15_Yellow_6GB_128GB_Anhoch ;
+    ex:ram "6GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16E_Black_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16E Black 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16E_Black_8GB_128GB_Anhoch,
+        ex:_IPHONE_16E_Black_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16E_Black_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16E Black 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16E_Black_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16E_White_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16E White 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16E_White_8GB_128GB_Anhoch,
+        ex:_IPHONE_16E_White_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16E_White_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16E White 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16E_White_8GB_256GB_Anhoch ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_Black_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Black 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Black_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_Black_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_Black_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Black 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Black_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PLUS_Black_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PLUS Black 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PLUS_Black_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_PLUS_Black_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PLUS_Teal_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PLUS Teal 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PLUS_Teal_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PLUS_Ultramarine_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PLUS Ultramarine 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PLUS_Ultramarine_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PLUS_Ultramarine_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PLUS Ultramarine 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PLUS_Ultramarine_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_Black_Titanium_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO Black Titanium 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_Black_Titanium_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_PRO_Black_Titanium_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PRO_Black_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO Black Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_Black_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_Black_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_Desert_Titanium_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO Desert Titanium 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_Desert_Titanium_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_PRO_Desert_Titanium_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PRO_Desert_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO Desert Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_Desert_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_Desert_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_MAX_Black_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO MAX Black Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_MAX_Black_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_MAX_Black_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO MAX Desert Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_512GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO MAX Desert Titanium 8GB/512GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_512GB_Anhoch,
+        ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_512GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "512GB" .
+
+ex:_IPHONE_16_PRO_MAX_Natural_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO MAX Natural Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_MAX_Natural_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_MAX_Natural_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_MAX_White_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO MAX White Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_MAX_White_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_MAX_White_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_Natural_Titanium_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO Natural Titanium 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_Natural_Titanium_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_PRO_Natural_Titanium_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PRO_Natural_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO Natural Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_Natural_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_Natural_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_PRO_White_Titanium_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO White Titanium 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_White_Titanium_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_PRO_White_Titanium_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_PRO_White_Titanium_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 PRO White Titanium 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_PRO_White_Titanium_8GB_256GB_Anhoch,
+        ex:_IPHONE_16_PRO_White_Titanium_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_Pink_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Pink 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Pink_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_Pink_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_Teal_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Teal 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Teal_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_Teal_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_Teal_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Teal 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Teal_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_Ultramarine_8GB_128GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Ultramarine 8GB/128GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Ultramarine_8GB_128GB_Anhoch,
+        ex:_IPHONE_16_Ultramarine_8GB_128GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "128GB" .
+
+ex:_IPHONE_16_Ultramarine_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 Ultramarine 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_Ultramarine_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:_IPHONE_16_White_8GB_256GB a ex:Phone ;
+    rdfs:label " IPHONE 16 White 8GB/256GB" ;
+    ex:isSoldAt ex:_IPHONE_16_White_8GB_256GB_Neptun ;
+    ex:ram "8GB" ;
+    ex:rom "256GB" .
+
+ex:hasPrice a rdf:Property .
+
+ex:hasURL a rdf:Property .
+
+ex:isSoldAt a rdf:Property .
+
+ex:ram a rdf:Property .
+
+ex:rom a rdf:Property .
+
+ex:store a rdf:Property .
+
+ex:IPHONE_14_Midnight_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 41990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/iPhone-14-128GB-Midnight" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_14_Starlight_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 41990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/iPhone-14-128GB-Starlight" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_15_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-15-128gb-black-0152" ;
+    ex:store ex:Anhoch .
+
+ex:IPHONE_15_Black_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-15-128GB-Black" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_15_Blue_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-15-128GB-Blue" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_15_Green_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-15-128gb-green-0156" ;
+    ex:store ex:Anhoch .
+
+ex:IPHONE_15_Green_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-15-128GB-Green" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_15_PLUS_Green_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 53390.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-15-Plus-128GB-Green" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_15_Pink_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-15-128gb-pink-0153" ;
+    ex:store ex:Anhoch .
+
+ex:IPHONE_15_Pink_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-15-128GB-Pink" ;
+    ex:store ex:Neptun .
+
+ex:IPHONE_16_White_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 54980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-128gb-white-3263" ;
+    ex:store ex:Anhoch .
+
+ex:IPHONE_16_White_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 54990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/iPhone-16-128GB-White" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A06_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 7480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a06-a065-6gb128gb-black-7243" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A06_Black_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 7499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A06-6-128GB--SM-A065FZKHSEE--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A06_Gold_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 7480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a06-a065-6gb128gb-gold-7242" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A06_Gold_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 7499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A06-6-128GB--SM-A065FZDHSEE--Gold" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A06_Light_Blue_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 7480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a06-a065-6gb128gb-light-blue-7244" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A06_Light_Blue_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 7499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A06-6-128GB--SM-A065FLBHSEE--Light-Blue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A16_Black_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 8480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a16-a165-4gb128gb-black-7274" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A16_Black_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 9999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A16-4-128GB--SM-A165FZKBEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A16_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 10980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a16-a165-8gb256gb-black-7432" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A16_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 11999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A16-4-256GB--SM-A165FZKCEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A16_Grey_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 8480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a16-a165-4gb128gb-gray-7276" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A16_Grey_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 9999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A16-4-128GB--SM-A165FZABEUC--Grey" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A16_Grey_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 10980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a16-a165-8gb256gb-gray-7431" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A16_Grey_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 11999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A16-4-256GB--SM-A165FZACEUC--Grey" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A16_Light_Green_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 8480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a16-a165-4gb128gb-light-green-7275" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A16_Light_Green_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 9999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A16-4-128GB--SM-A165FLGBEUC--Light-Green" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A16_Light_Green_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 10980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a16-a165-8gb256gb-light-green-7430" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A16_Light_Green_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 11999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A16-4-256GB--SM-A165FLGCEUC--Light-Green" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A25_A256F_5G_Dual_Sim_Blue_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 12480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a25-a256f-5g-6gb128gb-dual-sim-blue-1981" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A25_A256F_5G_Dual_Sim_Yellow_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 12480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a25-a256f-5g-6gb128gb-dual-sim-yellow-1983" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A26_5G_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 14480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a26-5g-6gb128gb-black-7638" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A26_5G_Black_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 14499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112078-SAMSUNG-Galaxy-A26-5G-6-128GB--SM-A266BZKBEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A26_5G_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 17980.0,
+        21980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a26-5g-8gb256gb-black-7641",
+        "https://www.anhoch.com/products/samsung-galaxy-a36-5g-8gb256gb-awesome-black-7650" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A26_5G_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 17999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112087-SAMSUNG-Galaxy-A26-5G-8-256GB--SM-A266BZKCEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A26_5G_Mint_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 14480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a26-5g-6gb128gb-mint-7637" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A26_5G_Mint_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 14499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112074-SAMSUNG-Galaxy-A26-5G-6-128GB--SM-A266BLGBEUC--Mint" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A26_5G_Mint_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 17980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a26-5g-8gb256gb-mint-7640" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A26_5G_Mint_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 17999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112086-SAMSUNG-Galaxy-A26-5G-8-256GB--SM-A266BLGCEUC--Mint" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A26_5G_White_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 17980.0,
+        21980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a26-5g-8gb256gb-white-7642",
+        "https://www.anhoch.com/products/samsung-galaxy-a36-5g-8gb256gb-awesome-white-7649" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A26_5G_White_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 17999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112088-SAMSUNG-Galaxy-A26-5G-8-256GB--SM-A266BZWCEUC--White" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A26_5G__SM_A266BZWBEUC__White_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 14499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112085-SAMSUNG-Galaxy-A26-5G-6-128GB--SM-A266BZWBEUC--White" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 18480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a36-5g-6gb128gb-awesome-black-7646",
+        "https://www.anhoch.com/products/samsung-galaxy-a36-5g-6gb128gb-awesome-white-7645" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 18499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112092-SAMSUNG-Galaxy-A36-5G-6-128GB--SM-A366BZKBEUC--Awesome-Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb256gb-awesome-graphite-7658" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 21999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112096-SAMSUNG-Galaxy-A36-5G-8-256GB--SM-A366BZKGEUC--Awesome-Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 18480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a36-5g-6gb128gb-awesome-lavander-7644" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 18499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112090-SAMSUNG-Galaxy-A36-5G-6-128GB--SM-A366BLVBEUC--Awesome-Lavander" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb256gb-awesome-lightgray-7656" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lavander_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 21999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112094-SAMSUNG-Galaxy-A36-5G-8-256GB--SM-A366BLVGEUC--Awesome-Lavander" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 18480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a36-5g-6gb128gb-awesome-lime-7643" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 18499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112089-SAMSUNG-Galaxy-A36-5G-6-128GB--SM-A366BLGBEUC--Awesome-Lime" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb256gb-awesome-pink-7655" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_Lime_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 21999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112093-SAMSUNG-Galaxy-A36-5G-8-256GB--SM-A366BLGGEUC--Awesome-Lime" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 14480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a26-5g-6gb128gb-white-7639" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 18499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112091-SAMSUNG-Galaxy-A36-5G-6-128GB--SM-A366BZABEUC--Awesome-White" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb256gb-awesome-olive-7657" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A36_5G_Awesome_White_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 21999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112095-SAMSUNG-Galaxy-A36-5G-8-256GB--SM-A366BZAGEUC--Awesome-White" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A55_5G_Awesome_Lemon_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 17995.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A55-5G-8-128GB--SM-A556BZYAEUC--Awesome-Lemon" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A55_5G_Awesome_Lilac_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 17995.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A55-5G-8-128GB--SM-A556BLVAEUC--Awesome-Lilac" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A55_5G_Awesome_Navy_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 17995.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-A55-5G-8-128GB--SM-A556BZKAEUC--Awesome-Navy" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 23480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb128gb-awesome-graphite-7654" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 23499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112100-SAMSUNG-Galaxy-A56-5G-8-128GB--SM-A566BZKAEUC--Awesome-Graphite" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Graphite_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112114-SAMSUNG-Galaxy-A56-5G-8-256GB--SM-A566BZKCEUC--Awesome-Graphite" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 23480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb128gb-awesome-lightgray-7652" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 23499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112098-SAMSUNG-Galaxy-A56-5G-8-128GB--SM-A566BZAAEUC--Awesome-Lightgray" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 21980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a36-5g-8gb256gb-awesome-lime-7647" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Lightgray_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112102-SAMSUNG-Galaxy-A56-5G-8-256GB--SM-A566BZACEUC--Awesome-Lightgray" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 23480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb128gb-awesome-olive-7653" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 23499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112099-SAMSUNG-Galaxy-A56-5G-8-128GB--SM-A566BZGAEUC--Awesome-Olive" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Olive_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112107-SAMSUNG-Galaxy-A56-5G-8-256GB--SM-A566BZGCEUC--Awesome-Olive" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 23480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a56-5g-8gb128gb-awesome-pink-7651" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 23499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112097-SAMSUNG-Galaxy-A56-5G-8-128GB--SM-A566BLIAEUC--Awesome-Pink" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 21980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-a36-5g-8gb256gb-awesome-lavander-7648" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_A56_5G_Awesome_Pink_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84112101-SAMSUNG-Galaxy-A56-5G-8-256GB--SM-A566BLICEUC--Awesome-Pink" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_FLIP6_5G_Silver_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 51980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb256gb-silver-shadow-7490" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_FLIP6_5G_Silver_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 48995.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-Flip6-5G-12-256GB--SM-F741BZSGEUC--Silver" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_FOLD6_5G_Silver_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 74995.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-Fold6-5G-12-256GB--SM-F956BZSBEUC--Silver" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S23FE_5G__6_4___50MP_8MP_12MP_10MP__4500_mAh_Graphite_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 29999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S23FE-5G-8-128GB--SM-S711BZADEUC--Graphite" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 35980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-fe-5g-8gb256gb-light-blue-7073" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Blue_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 35999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24FE-5G-8-256GB--SM-S721BLBGEUC--Blue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 32980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-fe-5g-8gb128gb-graphite-gray-7074" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 32999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24FE-5G-8-128GB--SM-S721BZKDEUC--Graphite" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 35980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-fe-5g-8gb256gb-graphite-gray-7075" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Graphite_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 35999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24FE-5G-8-256GB--SM-S721BZKGEUC--Graphite" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Mint_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 35980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-fe-5g-8gb256gb-mint-green-7120" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24FE_5G_Mint_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 35999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24FE-5G-8-256GB--SM-S721BLGGEUC--Mint-" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 38980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-5g-8gb128gb-onyx-black-2034" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 38999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24-5G-8-128GB--SM-S921BZKDEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 41980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-5g-8gb256gb-onyx-black-2038" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24_5G_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 41999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24-5G-8-256GB--SM-S921BZKGEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24_5G_Cobalt_Violet_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 38980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-5g-8gb128gb-cobalt-violet-2032" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 38980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-5g-8gb128gb-marble-gray-2033" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 38999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24-5G-8-128GB--SM-S921BZADEUC--Gray" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 41980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s24-5g-8gb256gb-marble-gray-2037" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S24_5G_Gray_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 41999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24-5G-8-256GB--SM-S921BZAGEUC--Gray" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S24__5G_Black_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 53999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SAMSUNG-Galaxy-S24--5G-12-512GB--SM-S926BZKGEUC--Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Blueblack_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 51980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb256gb-blueblack-8076" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb128gb-icyblue-7486" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110993-SAMSUNG-Galaxy-S25-5G-12-128GB--SM-S931BLBDEUC--Icyblue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 51980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb256gb-icyblue-7460" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Icyblue_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 51999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110997-SAMSUNG-Galaxy-S25-5G-12-256GB--SM-S931BLBGEUC--Icyblue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb128gb-mint-7487" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110994-SAMSUNG-Galaxy-S25-5G-12-128GB--SM-S931BLGDEUC--Mint" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 51980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb256gb-mint-7459" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Mint_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 51999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110998-SAMSUNG-Galaxy-S25-5G-12-256GB--SM-S931BLGGEUC--Mint" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb128gb-navy-7488" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110992-SAMSUNG-Galaxy-S25-5G-12-128GB--SM-S931BDBDEUC--Navy" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 51980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb256gb-navy-7461" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Navy_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 51999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110996-SAMSUNG-Galaxy-S25-5G-12-256GB--SM-S931BDBGEUC--Navy" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-5g-12gb128gb-silver-shadow-7489" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110995-SAMSUNG-Galaxy-S25-5G-12-128GB--SM-S931BZSDEUC--Silver-Shadow" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G_Silver_Shadow_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 51999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84110999-SAMSUNG-Galaxy-S25-5G-12-256GB--SM-S931BZSGEUC--Silver-Shadow" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G__SM_S931BZKDEUC__Blue_Black_12GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 48499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115364-SAMSUNG-Galaxy-S25-5G-12-128GB--SM-S931BZKDEUC--Blue-Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_5G__SM_S931BZKGEUC__Blue_Black_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 51999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115366-SAMSUNG-Galaxy-S25-5G-12-256GB--SM-S931BZKGEUC--Blue-Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 78480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb256gb-titanium-black-7497" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 7848.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111009-SAMSUNG-Galaxy-S25-Ultra-5G-12-256GB--SM-S938BZKDEUC--Titanium-Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 84980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb512gb-titanium-black-7456" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Black_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 8498.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111013-SAMSUNG-Galaxy-S25-Ultra-5G-12-512GB--SM-S938BZKGEUC--Titanium-Black" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 78480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb256gb-titanium-gray-7498" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 7848.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111011-SAMSUNG-Galaxy-S25-Ultra-5G-12-256GB--SM-S938BZTDEUC--Titanium-Gray" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 84980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb512gb-titanium-gray-7458" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Gray_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 8498.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111015-SAMSUNG-Galaxy-S25-Ultra-5G-12-512GB--SM-S938BZTGEUC--Titanium-Gray" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silver_Blue_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 78480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb256gb-titanium-silver-blue-7499" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silver_Blue_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 84980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb512gb-titanium-silver-blue-7453" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silverblue_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 7848.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111008-SAMSUNG-Galaxy-S25-Ultra-5G-12-256GB--SM-S938BZBDEUC--Titanium-Silverblue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Silverblue_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 8498.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111012-SAMSUNG-Galaxy-S25-Ultra-5G-12-512GB--SM-S938BZBGEUC--Titanium-Silverblue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_White_Silver_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 78480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb256gb-titanium-white-silver-7500" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_White_Silver_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 84980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-ultra-5g-12gb512gb-titanium-white-silver-7454" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G_Titanium_Whitesilver_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 7848.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111010-SAMSUNG-Galaxy-S25-Ultra-5G-12-256GB--SM-S938BZSDEUC--Titanium-Whitesilver" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25_ULTRA_5G__SM_S938BZSGEUC__Titanium_Whitesilver_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 8498.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111014-SAMSUNG-Galaxy-S25-Ultra-5G-12-512GB--SM-S938BZSGEUC--Titanium-Whitesilver" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 58980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb256gb-icyblue-7491" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 59999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111001-SAMSUNG-Galaxy-S25--5G-12-256GB--SM-S936BLBDEUC--Icyblue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 65980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb512gb-icyblue-7495" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Icyblue_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 66499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111005-SAMSUNG-Galaxy-S25--5G-12-512GB--SM-S936BLBGEUC--Icyblue" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 58980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb256gb-mint-7492" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 59999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111002-SAMSUNG-Galaxy-S25--5G-12-256GB--SM-S936BLGDEUC--Mint" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G_Mint_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 65980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb512gb-mint-7457" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 58980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb256gb-navy-7493" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 59999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111000-SAMSUNG-Galaxy-S25--5G-12-256GB--SM-S936BDBDEUC--Navy" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 65980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb512gb-navy-7496" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Navy_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 66499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111004-SAMSUNG-Galaxy-S25--5G-12-512GB--SM-S936BDBGEUC--Navy" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 58980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb256gb-silver-shadow-7494" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 65980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-s25-plus--5g-12gb512gb-silver-shadow-7455" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_S25__5G_Silver_Shadow_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 66499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111007-SAMSUNG-Galaxy-S25--5G-12-512GB--SM-S936BZSGEUC--Silver-Shadow" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_S25__5G__SM_S936BLGGEUC__Mint_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 66499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111006-SAMSUNG-Galaxy-S25--5G-12-512GB--SM-S936BLGGEUC--Mint" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_XCOVER7_RUGGED_5G_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 17980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-xcover7-rugged-5g-6gb128gb-black-7144" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BDBGEUC__NAVY_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 71999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115723-SAMSUNG-Galaxy-Z-Flip7-5G-12-256GB--SM-F766BDBGEUC--NAVY" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BDBHEUC__NAVY_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 79999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115726-SAMSUNG-Galaxy-Z-Flip7-5G-12-512GB--SM-F766BDBHEUC--NAVY" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZKGEUC__JETBLACK_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 71999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115722-SAMSUNG-Galaxy-Z-Flip7-5G-12-256GB--SM-F766BZKGEUC--JETBLACK" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZKHEUC__JETBLACK_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 79999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115725-SAMSUNG-Galaxy-Z-Flip7-5G-12-512GB--SM-F766BZKHEUC--JETBLACK" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_5G__SM_F766BZRGEUC__CORALRED_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 71999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115721-SAMSUNG-Galaxy-Z-Flip7-5G-12-256GB--SM-F766BZRGEUC--CORALRED" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZKGEUC__BLACK_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 59999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115717-SAMSUNG-Galaxy-Z-Flip7-FE-5G-8-128GB--SM-F761BZKGEUC--BLACK" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZKHEUC__BLACK_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 63999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115719-SAMSUNG-Galaxy-Z-Flip7-FE-5G-8-256GB--SM-F761BZKHEUC--BLACK" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZWGEUC__WHITE_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 59999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115718-SAMSUNG-Galaxy-Z-Flip7-FE-5G-8-128GB--SM-F761BZWGEUC--WHITE" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP7_FE_5G__SM_F761BZWHEUC__WHITE_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 63999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115720-SAMSUNG-Galaxy-Z-Flip7-FE-5G-8-256GB--SM-F761BZWHEUC--WHITE" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Blue_Shadow_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 71980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-5g-12gb256gb-blue-shadow-8139" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Blue_Shadow_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-5g-12gb512gb-blue-shadow-8070" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Coral_Red_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 71980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-5g-12gb256gb-coral-red-8078" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Coral_Red_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-5g-12gb512gb-coral-red-8079" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Jet_Black_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 71980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-5g-12gb256gb-jet-black-8075" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_5G_Jet_Black_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-5g-12gb512gb-jet-black-8069" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_Black_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 59980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-fe-5g-8gb128gb-black-8140" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 63980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-fe-5g-8gb256gb-black-8072" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_White_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 59980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-fe-5g-8gb128gb-white-8071" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FLIP_7_FE_5G_White_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 63980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-flip-7-fe-5g-8gb256gb-white-8073" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BDBBEUC__NAVY_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 124999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115728-SAMSUNG-Galaxy-Z-Fold7-5G-12-256GB--SM-F966BDBBEUC--NAVY" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BDBCEUC__NAVY_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 134999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115731-SAMSUNG-Galaxy-Z-Fold7-5G-12-512GB--SM-F966BDBCEUC--NAVY" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZKBEUC__JETBLACK_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 124999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115727-SAMSUNG-Galaxy-Z-Fold7-5G-12-256GB--SM-F966BZKBEUC--JETBLACK" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZKCEUC__JETBLACK_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 134999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115730-SAMSUNG-Galaxy-Z-Fold7-5G-12-512GB--SM-F966BZKCEUC--JETBLACK" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FOLD7_5G__SM_F966BZSBEUC__SILVER_SHADOW_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 124999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84115729-SAMSUNG-Galaxy-Z-Fold7-5G-12-256GB--SM-F966BZSBEUC--SILVER-SHADOW" ;
+    ex:store ex:Neptun .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_6_5G_Navy_Blue_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 74980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-fold-6-5g-12gb256gb-navy-blue-5874" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Blue_Shadow_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 124980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-fold-7-5g-12gb256gb-blue-shadow-8142" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Jet_Black_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 124980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-fold-7-5g-12gb256gb-jet-black-8143" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Jet_Black_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 134980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-fold-7-5g-12gb512gb-jet-black-8144" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Silver_Shadow_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 124980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-fold-7-5g-12gb256gb-silver-shadow-8141" ;
+    ex:store ex:Anhoch .
+
+ex:SAMSUNG_GALAXY_Z_FOLD_7_5G_Silver_Shadow_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 134980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/samsung-galaxy-z-fold-7-5g-12gb512gb-silver-shadow-8074" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_5G_Titan_Blue_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 31980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14t-5g-12gb256gb-titan-blue-7160" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_Lemon_Green_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 31999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-14T-12-256GB-Lemon-Green" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_14T_PRO_5G_Titan_Black_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 41980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14t-pro-5g-12gb512gb-titan-black-7211" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_PRO_5G_Titan_Blue_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 41980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14t-pro-5g-12gb512gb-titan-blue-7191" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_PRO_Titan_Black_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 41980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14t-pro-5g-12gb512gb-titan-gray-7190" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_PRO_Titan_Black_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 41999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-14T-Pro-12-512GB-Titan-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_14T_Titan_Black_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 31980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14t-5g-12gb256gb-titan-black-7158" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_Titan_Black_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 31999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-14T-12-256GB-Titan-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_14T_Titan_Blue_12GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 31980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14t-5g-12gb256gb-titan-gray-7159" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_14T_Titan_Blue_12GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 31999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-14T-12-256GB-Titan-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_14_ULTRA_5G_Black_16GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 69980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-14-ultra-5g-16gb512gb-black-5741" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-13-6gb128gb-midnight-black-5696" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 6799.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-13-6-128GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Midnight_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 7499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-13-8-256GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Ocean_Blue_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 6799.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-13-6-128GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Ocean_Blue_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 7499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-13-8-256GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_13_6_79___108_2_13MP__5030mAh__Pearl_Pink_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 6799.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-13-6-128GB-Pearl-Pink" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_13_Ocean_Blue_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-13-6gb128gb-ocean-blue-5697" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_13_Pearl_Pink_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-13-6gb128gb-pearl-pink-5698" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_13_Pearl_Pink_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 7780.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-13-8gb256gb-pearl-pink-5701" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Midnight_Black_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 5180.0,
+        5980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-14c-4gb128gb-midnight-black-7208",
+        "https://www.anhoch.com/products/xiaomi-redmi-a5-4gb128gb-midnight-black-7791" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Midnight_Black_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 5599.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-14C-4-128GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_14C_Midnight_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 7780.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-13-8gb256gb-midnight-black-5699" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Midnight_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 6199.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-14C-8-256GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_14C_Sage_Green_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 5980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-14c-4gb128gb-sage-green-7167" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Sage_Green_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 5599.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-14C-4-128GB-Sage-Green" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_14C_Sage_Green_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6180.0,
+        8980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-14c-8gb256gb-sage-green-7210",
+        "https://www.anhoch.com/products/xiaomi-redmi-15c-8gb256gb-green-8136" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Sage_Green_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 6199.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-14C-8-256GB-Sage-Green" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_14C_Starry_Blue_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 5180.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-a5-4gb128gb-ocean-blue-7792" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Starry_Blue_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 5599.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-14C-4-128GB-Starry-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_14C_Starry_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6180.0,
+        7780.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-13-8gb256gb-ocean-blue-5700",
+        "https://www.anhoch.com/products/xiaomi-redmi-14c-8gb256gb-starry-blue-7209" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_14C_Starry_Blue_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 6199.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-14C-8-256GB-Starry-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_15C_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 8980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15c-8gb256gb-black-8117" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15C_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 8980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15c-8gb256gb-blue-8118" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15C_Midnight_Black_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15c-4gb128gb-black-8116" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15C_Midnight_Black_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 7299.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84116235-Xiaomi-Redmi-15C-4-128GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_15C_Midnight_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 11480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15-8gb256gb-midnight-black-8174" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15C_Midnight_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 9499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84116236-Xiaomi-Redmi-15C-8-256GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_15C_Moonlight_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 6180.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-14c-8gb256gb-midnight-black-7252" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15C_Moonlight_Blue_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 9499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84116237-Xiaomi-Redmi-15C-8-256GB-Moonlight-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_15_Midnight_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 9980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15-6gb128gb-midnight-black-8170" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15_Sandy_Purple_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 9980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15-6gb128gb-sandy-purple-8173" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_15_Titan_Gray_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 11480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15-8gb256gb-titan-gray-8175" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_A5_Midnight_Black_3GB_64GB_Anhoch a ex:Sale ;
+    ex:hasPrice 4180.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-a5-3gb64gb-midnight-black-7767" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_A5_Midnight_Black_3GB_64GB_Neptun a ex:Sale ;
+    ex:hasPrice 4499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113153-Xiaomi-Redmi-A5-3-64GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_A5_Midnight_Black_4GB___128GB___Neptun a ex:Sale ;
+    ex:hasPrice 5299.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113697-Xiaomi-Redmi-A5-4-128GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_A5_Ocean_Blue_3GB_64GB_Anhoch a ex:Sale ;
+    ex:hasPrice 4180.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-a5-3gb64gb-ocean-blue-7766" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_A5_Ocean_Blue_3GB_64GB_Neptun a ex:Sale ;
+    ex:hasPrice 4499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113154-Xiaomi-Redmi-A5-3-64GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_A5_Ocean_Blue_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 5980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-14c-4gb128gb-starry-blue-7171" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_A5_Ocean_Blue_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 5299.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113156-Xiaomi-Redmi-A5-4-128GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_A5_Sandy_Gold_3GB_64GB_Anhoch a ex:Sale ;
+    ex:hasPrice 4180.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-a5-3gb64gb-sandy-gold-7768" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_A5_Sandy_Gold_3GB_64GB_Neptun a ex:Sale ;
+    ex:hasPrice 4499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113155-Xiaomi-Redmi-A5-3-64GB-Sandy-Gold" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_A5_Sandy_Gold_4GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 5180.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-a5-4gb128gb-sandy-gold-7793" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_A5_Sandy_Gold_4GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 5299.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113157-Xiaomi-Redmi-A5-4-128GB-Sandy-Gold" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_13_Mint_Green_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 9980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-15-6gb128gb-titan-gray-8172" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_13_Mint_Green_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 6995.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-13-6-128GB-Mint-Green" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14S_Aurora_Purple_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 11480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-8gb256gb-mist-purple-7355" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14S_Aurora_Purple_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 12999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113326-Xiaomi-Redmi-Note-14S-8-256GB-Aurora-Purple" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14S_Midnight_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 12980.0,
+        15480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-8gb256gb-midnight-black-7406",
+        "https://www.anhoch.com/products/xiaomi-redmi-note-14s-8gb256gb-midnight-black-7781" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14S_Midnight_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 12999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113324-Xiaomi-Redmi-Note-14S-8-256GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14S_Ocean_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 12980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14s-8gb256gb-ocean-blue-7782" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14S_Ocean_Blue_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 12999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84113325-Xiaomi-Redmi-Note-14S-8-256GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Midnight_Black_6GB___128GB___Neptun a ex:Sale ;
+    ex:hasPrice 9999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-4G-6-128GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Midnight_Black_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 10999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-4G-8-256GB-Midnight-Black-" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Mist_Purple_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 10480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-6gb128gb-mist-purple-7352" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Mist_Purple_6GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 9999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111823-Xiaomi-Redmi-Note-14-4G-6-128GB-Mist-Purple" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Ocean_Blue_6GB___128GB___Neptun a ex:Sale ;
+    ex:hasPrice 9999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/SMARTPHONE-Xiaomi-Redmi-Note-14-4G-6-128GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Ocean_Blue_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 10999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-4G-8-256GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Purple_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 12980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14s-8gb256gb-aurora-purple-7783" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_4G_Purple_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 10999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111342-Xiaomi-Redmi-Note-14-4G-8-256GB-Purple" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_Midnight_Black_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 10480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-6gb128gb-midnight-black-7407" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_Midnight_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 11480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-8gb256gb-midnight-black-7354" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_Ocean_Blue_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 10480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-6gb128gb-ocean-blue-7353" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_Ocean_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 11480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-8gb256gb-ocean-blue-7356" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Aurora_Purple_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 15499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro-4G-8-256GB-Aurora-Purple" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Midnight_Black_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 15499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro-4G-8-256GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_4G_Ocean_Blue_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 15499.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro-4G-8-256GB-Ocean-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_Aurora_Purple_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 15480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-8gb256gb-aurora-purple-7359" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO_Ocean_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 15480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-8gb256gb-ocean-blue-7358" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-plus--5g-12gb512gb-frost-blue-7364" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_12GB___512GB___Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro--5G-12-512GB-Frost-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 22980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-plus--5g-8gb256gb-frost-blue-7361" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Frost_Blue_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 22999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro--5G-8-256GB-Frost-Blue" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavander_Purple_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 22980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-plus--5g-8gb256gb-lavender-purple-7362" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavander_Purple_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 22999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111340-Xiaomi-Redmi-Note-14-Pro--5G-8-256GB-Purple" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavender_Purple_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-plus--5g-12gb512gb-lavender-purple-7365" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Lavender_Purple_12GB___512GB___Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro--5G-12-512GB-Lavender-Purple" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_12GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 25980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-plus--5g-12gb512gb-midnight-black-7363" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_12GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 25999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111341-Xiaomi-Redmi-Note-14-Pro--5G-12-512GB-Black" ;
+    ex:store ex:Neptun .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 22980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/xiaomi-redmi-note-14-pro-plus--5g-8gb256gb-midnight-black-7405" ;
+    ex:store ex:Anhoch .
+
+ex:XIAOMI_REDMI_NOTE_14_PRO__5G_Midnight_Black_8GB___256GB___Neptun a ex:Sale ;
+    ex:hasPrice 22999.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Xiaomi-Redmi-Note-14-Pro--5G-8-256GB-Midnight-Black" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_15_Blue_MTP43RXA_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-15-128gb-blue-mtp43rxa-0484" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_15_Yellow_6GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 48480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-15-128gb-yellow-0154" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16E_Black_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 36980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16e-128gb-black-6394" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16E_Black_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 36990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111870-Apple-iPhone-16e-128GB-Black" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16E_Black_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 43980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16e-256gb-black-6949" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16E_White_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 36980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16e-128gb-white-6393" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16E_White_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 36990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/84111871-Apple-iPhone-16e-128GB-White" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16E_White_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 43980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16e-256gb-white-6395" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_Black_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 54980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-128gb-black-mye73z-6154" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_Black_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 54990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-128GB-Black" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_Black_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 63990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-256GB-Black" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PLUS_Black_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 65280.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-plus-128gb-black-3221" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PLUS_Black_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 61990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Plus-128GB-Black" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PLUS_Teal_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 61990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Plus-128GB-Teal" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PLUS_Ultramarine_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 61990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Plus-128GB-Ultramarine" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PLUS_Ultramarine_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 68990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Plus-256GB-Ultramarine" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_Black_Titanium_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 72480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-128gb-blacktitanium-3212" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_Black_Titanium_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 72490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-128GB-Black-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_Black_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-256gb-natural-titanium-3216" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_Black_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 79990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-256GB-Black-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_Desert_Titanium_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 72480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-128gb-naturaltitanium-5730" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_Desert_Titanium_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 72490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-128GB-Desert-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_Desert_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-256gb-blacktitanium-3244" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_Desert_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 79990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-256GB-Desert-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_MAX_Black_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 89480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-max-256gb-black-titanium-3217" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_MAX_Black_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 89390.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-Max-256GB-Black-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 89480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-max-256gb-whitetitanium-5731" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 89390.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-Max-256GB-Desert-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_512GB_Anhoch a ex:Sale ;
+    ex:hasPrice 99980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-max-512gb-black-titanium-4098",
+        "https://www.anhoch.com/products/apple-iphone-16-pro-max-512gb-desert-titanium-3496" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_MAX_Desert_Titanium_8GB_512GB_Neptun a ex:Sale ;
+    ex:hasPrice 99990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-Max-512GB-Desert-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_MAX_Natural_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 89480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-max-256gb-deserttitanium-5732" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_MAX_Natural_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 89390.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-Max-256GB-Natural-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_MAX_White_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 89480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-max-256gb-naturaltitanium-3220" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_MAX_White_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 89390.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-Max-256GB-White-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_Natural_Titanium_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 72480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-128gb-deserttitanium-7315" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_Natural_Titanium_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 72490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-128GB-Natural-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_Natural_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-256gb-deserttitanium-3246" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_Natural_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 79990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-256GB-Natural-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_White_Titanium_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 72480.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-128gb-whitetitanium-6950" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_White_Titanium_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 72490.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-128GB-White-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_PRO_White_Titanium_8GB_256GB_Anhoch a ex:Sale ;
+    ex:hasPrice 79980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-pro-256gb-black-titanium-3697" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_PRO_White_Titanium_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 79990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-Pro-256GB-White-Titanium" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_Pink_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 54980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-128-gb-pink-6712" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_Pink_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 54990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-128GB-Pink" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_Teal_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 54980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-128gb-teal-3210" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_Teal_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 54990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-128GB-Teal" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_Teal_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 63990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-256GB-Teal" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_Ultramarine_8GB_128GB_Anhoch a ex:Sale ;
+    ex:hasPrice 54980.0 ;
+    ex:hasURL "https://www.anhoch.com/products/apple-iphone-16-128gb-ultramarine-3211" ;
+    ex:store ex:Anhoch .
+
+ex:_IPHONE_16_Ultramarine_8GB_128GB_Neptun a ex:Sale ;
+    ex:hasPrice 54990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-128GB-Ultramarine" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_Ultramarine_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 63990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-256GB-Ultramarine" ;
+    ex:store ex:Neptun .
+
+ex:_IPHONE_16_White_8GB_256GB_Neptun a ex:Sale ;
+    ex:hasPrice 63990.0 ;
+    ex:hasURL "https://www.neptun.mk/categories/mobilni_telefoni/Apple-iPhone-16-256GB-White" ;
+    ex:store ex:Neptun .
+
+ex:Anhoch a ex:Store .
+
+ex:Neptun a ex:Store .
+

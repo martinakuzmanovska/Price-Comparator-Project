@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phone Details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-800">
+    <div class="container mx-auto px-4 py-12">
+        <a href="frontend.html" class="text-blue-600 hover:underline mb-8 inline-block">&larr; Back to Search</a>
+        <div class="bg-white rounded-xl shadow-lg p-8 max-w-xl mx-auto">
+            <h1 id="phoneLabel" class="text-3xl font-bold mb-4"></h1>
+            <div class="mb-4">
+                <span class="font-semibold">RAM:</span> <span id="ram"></span>
+            </div>
+            <div class="mb-4">
+                <span class="font-semibold">ROM:</span> <span id="rom"></span>
+            </div>
+            <div class="mb-6">
+                <h2 class="text-xl font-semibold mb-2">Stores</h2>
+                <div class="mb-2">
+                    <span class="font-semibold">Anhoch:</span>
+                    <span id="anhochPrice"></span>
+                    <span id="anhochURL"></span>
+                </div>
+                <div>
+                    <span class="font-semibold">Neptun:</span>
+                    <span id="neptunPrice"></span>
+                    <span id="neptunURL"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Parse query parameters
+        const params = new URLSearchParams(window.location.search);
+
+        function setOrNotFound(id, value, isUrl = false) {
+            const el = document.getElementById(id);
+            if (!value || value === "NOT FOUND") {
+                el.textContent = "NOT FOUND";
+            } else if (isUrl) {
+                el.innerHTML = `&nbsp;<a href="${value}" target="_blank" class="text-blue-600 underline">View</a>`;
+            } else {
+                el.textContent = value;
+            }
+        }
+
+        document.getElementById('phoneLabel').textContent = params.get('phoneLabel') || 'Phone Details';
+        setOrNotFound('ram', params.get('ram'));
+        setOrNotFound('rom', params.get('rom'));
+        setOrNotFound('anhochPrice', params.get('anhochPrice') ? 'MKD' + params.get('anhochPrice') : 'NOT FOUND');
+        setOrNotFound('anhochURL', params.get('anhochURL'), true);
+        setOrNotFound('neptunPrice', params.get('neptunPrice') ? 'MKD' + params.get('neptunPrice') : 'NOT FOUND');
+        setOrNotFound('neptunURL', params.get('neptunURL'), true);
+    </script>
+</body>
+</html>
